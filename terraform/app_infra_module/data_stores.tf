@@ -74,7 +74,7 @@ resource "aws_elasticache_cluster" "lbh-redis" {
   cluster_id           = "report-a-defect-redis-${var.environment_name}"
   engine               = "redis"
   engine_version       = "7.0"
-  node_type            = "cache.t2.micro"
+  node_type            = "cache.t3.micro"
   num_cache_nodes      = 1
   port                 = local.redis_port
   parameter_group_name = "default.redis7"
